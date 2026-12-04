@@ -643,6 +643,11 @@ body.game-modal-open { overflow: hidden; }
   .play-button, .lang-button { transition: none; }
 }
 
+/* Closed test: aligned buttons and mobile layout */
+.test-steps .guide-card { display: flex; flex-direction: column; min-width: 0; }
+.test-steps .guide-card p { flex: 1; }
+.test-steps .play-button { width: 100%; text-align: center; font-size: 15px; padding: 16px 12px; }
+@media (max-width: 600px) { .test-steps { grid-template-columns: 1fr; } }
 </style>
 <!-- Google Analytics (GA4) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CHJ4ZNK6ZB"></script>
@@ -677,13 +682,10 @@ body.game-modal-open { overflow: hidden; }
 </p>
 </div>
 <div class="android-status">
-<p class="android-title" data-en="Android App In Development!" data-ja="Androidアプリ版 開発中！">Android App In Development!</p>
-<p class="android-note" data-en="Monthly rankings, gacha and more are planned!" data-ja="ランキング・ガチャなどの新機能を搭載予定！">Monthly rankings, gacha and more are planned!</p>
-</div>
-</div>
-<div class="android-status">
-<p class="android-title" data-en="Android App In Development!" data-ja="Androidアプリ版 開発中！">Android App In Development!</p>
-<p class="android-note" data-en="Monthly rankings, gacha and more are planned!" data-ja="ランキング・ガチャなどの新機能を搭載予定！">Monthly rankings, gacha and more are planned!</p>
+  <p class="android-title">Android Closed Testing Now Open!</p>
+  <p class="android-note">Android testers wanted! Try character skins, gacha, and more.</p>
+  <p class="android-title" style="font-size:16px;">Tester reward: 500 bonus coins (one-time reward)</p>
+  <a class="play-button" href="#download">How to Join the Android Test</a>
 </div>
 </div>
 <!-- ゲーム紹介 -->
@@ -766,12 +768,12 @@ body.game-modal-open { overflow: hidden; }
 <div class="app-section-label">
       ANDROID APP VERSION
     </div>
-<h2 data-en="Android App in Development!" data-ja="Androidアプリ版 開発中！">Android App in Development!</h2>
-<p data-en="Explore features planned for the Android app below." data-ja="ここからはAndroidアプリ版で予定している機能の紹介です。">Explore features planned for the Android app below.</p>
+<h2 data-en="Android Closed Test Now Open!" data-ja="Android版 クローズドテスト実施中！">Android Closed Test Now Open!</h2>
+<p data-en="Explore Android app features and learn how to join the closed test below." data-ja="Androidアプリ版の機能とテスト参加方法をご紹介します。">Explore Android app features and learn how to join the closed test below.</p>
 </div>
 <!-- アプリ版ゲームモード -->
 <section class="app-only" id="modes">
-<div class="app-only-label" data-en="Android app · In development" data-ja="Androidアプリ版・開発中">Android app · In development</div>
+<div class="app-only-label" data-en="Android app · Closed test" data-ja="Androidアプリ版・クローズドテスト">Android app · In development</div>
 <h2>GAME MODES</h2>
 <div class="cards">
 <div class="card">
@@ -780,7 +782,7 @@ body.game-modal-open { overflow: hidden; }
 </div>
 <div class="card">
 <h3>RANKING MODE</h3>
-<p data-en="Compete in monthly global rankings! Submit your personal best and climb the leaderboard." data-ja="世界のプレイヤーと月間ランキングで勝負！自己ベストを登録して上位を目指そう。">Compete in monthly global rankings! Submit your personal best and climb the leaderboard.</p>
+<p data-en="Coming soon! Compete in monthly global rankings and climb the leaderboard." data-ja="準備中！世界のプレイヤーと月間ランキングで勝負しよう。">Coming soon! Compete in monthly global rankings and climb the leaderboard.</p>
 </div>
 </div>
 </section>
@@ -788,6 +790,7 @@ body.game-modal-open { overflow: hidden; }
 <section class="app-only" id="ranking">
 <div class="app-only-label" data-en="Android app · In development" data-ja="Androidアプリ版・開発中">Android app · In development</div>
 <h2>MONTHLY RANKING</h2>
+<p class="android-title">COMING SOON — Not available in the current closed test.</p>
 <div class="ranking-box">
 <h3 data-en="Monthly Global Rankings" data-ja="毎月開催！世界ランキング">Monthly Global Rankings</h3>
 <p data-en="Submit your personal best up to four times each month!" data-ja="1か月に最大4回、自己ベストを登録できるランキング大会！">Submit your personal best up to four times each month!</p>
@@ -811,12 +814,15 @@ body.game-modal-open { overflow: hidden; }
 </div>
 <div class="faq-item">
 <h3 data-en="Q. What's different in the app?" data-ja="Q. WEB版とアプリ版は何が違いますか？">Q. What's different in the app?</h3>
-<p data-en="The web version is a free demo. Monthly rankings, gacha, and more are planned for the Android app." data-ja="WEB版は無料体験版です。Androidアプリ版では月間ランキングやガチャなどの機能を予定しています。">The web version is a free demo. Monthly rankings, gacha, and more are planned for the Android app.</p>
+<p data-en="The web version is a free demo. The Android app includes character skins and gacha. Monthly rankings are coming soon." data-ja="WEB版は無料体験版です。Android版にはキャラスキンやガチャがあり、月間ランキングは準備中です。">The web version is a free demo. The Android app includes character skins and gacha. Monthly rankings are coming soon.</p>
 </div>
 <div class="faq-item">
 <h3 data-en="Q. When will the Android app launch?" data-ja="Q. Androidアプリ版はいつ公開されますか？">Q. When will the Android app launch?</h3>
-<p data-en="It's currently in development. The release date will be announced in NEWS on this site." data-ja="現在開発中です。公開日が決まり次第、この公式サイトのNEWSでお知らせします。">It's currently in development. The release date will be announced in NEWS on this site.</p>
+<p data-en="The Android closed test is open. The official release date will be announced in NEWS on this site." data-ja="Android版はクローズドテスト実施中です。正式公開日はNEWSでお知らせします。">The Android closed test is open. The official release date will be announced in NEWS on this site.</p>
 </div>
+<div class="faq-item"><h3>Q. How do I join the Android closed test?</h3><p>Join our Google Group, opt in on Google Play, and install the app using the same Google account. No administrator approval is required. See the <a href="#download" style="color:#9eeaff;">three steps below</a>.</p></div>
+<div class="faq-item"><h3>Q. Is the Android closed test free?</h3><p>Yes. Joining and playing are free. Closed test participants can receive 500 bonus coins in the game as a one-time reward.</p></div>
+<div class="faq-item"><h3>Q. Why can't I install the app?</h3><p>Check that you are using the same Google account for all three steps. The test is available only in selected countries and regions and on supported devices. Access may take some time to update.</p></div>
 </div>
 </section>
 <!-- お知らせ -->
@@ -829,11 +835,38 @@ body.game-modal-open { overflow: hidden; }
 
 </section>
 <!-- ダウンロード -->
-<section class="app-only" id="download">
-<div class="app-only-label" data-en="Android app · In development" data-ja="Androidアプリ版・開発中">Android app · In development</div>
-<h2>DOWNLOAD</h2>
-<p class="sub" data-en="Android version in development" data-ja="Android版 開発中">Android version in development</p>
-<span class="button">COMING SOON</span>
+<section id="download" class="app-only">
+  <div class="app-only-label">Android CLOSED TEST</div>
+  <h2>ANDROID TEST</h2>
+  <p class="section-text">Join the #GUNEO Android closed test!</p>
+  <p class="sub">Free to join and play.<br>An Android device and a Google account are required.</p>
+  <div class="web-trial-panel">
+    <p class="android-title">TESTER REWARD: 500 BONUS COINS</p>
+    <p class="sub">Claim your reward in the game (one time only).</p>
+  </div>
+  <p class="guide-note">Please use the same Google account for all three steps below.</p>
+  <div class="guide-grid test-steps">
+    <div class="guide-card">
+      <h3>STEP 1</h3>
+      <p>Join our Google Group. No administrator approval is required.</p>
+      <a class="play-button" href="https://groups.google.com/g/guneo-testers" target="_blank" rel="noopener noreferrer">Join Google Group</a>
+    </div>
+    <div class="guide-card">
+      <h3>STEP 2</h3>
+      <p>Opt in to the closed test on Google Play.</p>
+      <a class="play-button" href="https://play.google.com/apps/testing/com.guneostudio.guneo" target="_blank" rel="noopener noreferrer">Become a Tester</a>
+    </div>
+    <div class="guide-card">
+      <h3>STEP 3</h3>
+      <p>Install the app from Google Play.</p>
+      <a class="play-button" href="https://play.google.com/store/apps/details?id=com.guneostudio.guneo" target="_blank" rel="noopener noreferrer">Open Google Play</a>
+    </div>
+  </div>
+  <p class="guide-note">Available only in selected countries and regions and on supported devices.<br>
+    Test access may take some time to update.<br>
+    This is a pre-release test version and may contain bugs.<br>
+    Ranking Mode is currently in development.</p>
+  <p class="guide-note">Please <a href="/contact/" style="color:#9eeaff;">contact us</a> with bug reports or feedback.</p>
 </section>
 </main>
 <!-- WEB体験版ポップアップ：開くまでゲームを読み込まない -->
